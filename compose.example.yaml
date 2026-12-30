@@ -1,0 +1,20 @@
+name: roamgate
+services:
+  roamgate:
+    image: chrisgray0626/roamgate:latest
+    restart: unless-stopped
+    ports:
+      - "4534:4534"
+    environment:
+      NAVIDROME_URL: "http://YOUR_NAVIDROME_HOST:4533"
+      NAVIDROME_API_KEY: "YOUR_NAVIDROME_API_KEY"
+      GO_MUSIC_API_URL: "http://YOUR_GO_MUSIC_API_HOST:8080"
+      # GO_MUSIC_SOURCES: "migu,kuwo,netease,qq"
+    volumes:
+      # 左侧为宿主机目录，右侧容器路径与 Dockerfile 一致。
+      - ./data:/data
+      - type: bind
+        source: ./music
+        target: /music
+        bind:
+          create_host_path: false

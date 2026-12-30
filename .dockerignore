@@ -1,0 +1,5 @@
+*
+!roamgate/
+!roamgate/*.py
+!pyproject.toml
+!uv.lock

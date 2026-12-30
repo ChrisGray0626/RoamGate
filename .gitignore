@@ -1,0 +1,11 @@
+.env
+.env.dev
+/compose.yaml
+.dev/
+.venv/
+__pycache__/
+data/
+music/
+*.pyc
+.ruff_cache/
+.idea

@@ -1,0 +1,9 @@
+[project]
+name = "roamgate"
+version = "0.1.0"
+description = "Subsonic gateway for Navidrome and authorized music libraries"
+requires-python = ">=3.12"
+dependencies = ["aiohttp>=3.13.3,<4", "multidict>=6,<8"]
+
+[tool.uv]
+package = false
